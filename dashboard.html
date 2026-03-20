@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard - Cyber Sirens</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <div class="card">
+
+        <h2>Welcome {{name}}</h2>
+        <p>Check your weekly income loss risk using AI</p>
+
+        <form action="/predict" method="POST">
+
+            <label>Temperature (°C)</label>
+            <input type="number" name="temperature" required>
+
+            <label>Rainfall (mm)</label>
+            <input type="number" name="rainfall" required>
+
+            <label>Pollution Index</label>
+            <input type="number" name="pollution" required>
+
+            <label>Working Hours</label>
+            <input type="number" name="working_hours" required>
+
+            <button class="btn">Predict Income Loss</button>
+
+        </form>
+
+    </div>
+</div>
+
+</body>
+</html>

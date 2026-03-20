@@ -1,0 +1,81 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(to right, #0a4d68, #088395);
+    height: 100vh;
+}
+
+/* center container */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* glass card */
+.card {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 40px;
+    width: 400px;
+    border-radius: 15px;
+    text-align: center;
+    backdrop-filter: blur(10px);
+    color: white;
+    box-shadow: 0px 5px 20px rgba(0,0,0,0.3);
+}
+
+/* headings */
+h1 {
+    margin-bottom: 10px;
+}
+
+p {
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+/* form inputs */
+input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border: none;
+    border-radius: 8px;
+}
+
+/* button */
+.btn {
+    width: 100%;
+    padding: 12px;
+    background: #00f5d4;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #0affef;
+}
+
+/* result box */
+.result-box {
+    background: white;
+    color: black;
+    padding: 15px;
+    border-radius: 10px;
+    font-size: 18px;
+    margin: 20px 0;
+}
+
+.success {
+    color: #00ff88;
+}
+
+.warning {
+    color: #ffcc00;
+}

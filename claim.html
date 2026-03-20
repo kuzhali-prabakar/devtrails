@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Claim Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <div class="card">
+
+        <h2>AI Prediction Result</h2>
+
+        <div class="result-box">
+            Estimated Income Loss: ₹ {{loss}}
+        </div>
+
+        {% if loss > 100 %}
+            <h3 class="success">Claim Approved Automatically</h3>
+        {% else %}
+            <h3 class="warning">No Claim Required</h3>
+        {% endif %}
+
+        <a href="/">
+            <button class="btn">Back to Home</button>
+        </a>
+
+    </div>
+</div>
+
+</body>
+</html>
